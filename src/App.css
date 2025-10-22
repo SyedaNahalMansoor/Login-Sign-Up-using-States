@@ -1,38 +1,65 @@
-.App {
-  text-align: center;
+@import url('https://fonts.googleapis.com/css2?family=Lobster+Two:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+body{
+    background-color: darkgray;
+    font-family: "Lobster Two", sans-serif;
+    color: black;
+    text-shadow: 3px 3px 3px white;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.input{
+    display: block;
+    margin: auto;
+    margin-top: 20px;
+    padding: 10px;
+    width: 30%;
+    border: 2px solid blue;
+    border-radius: 10px;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+p{
+    margin-top: 20px;
+    font-size: 18px;
 }
 
-.App-link {
-  color: #61dafb;
+a{
+    color: blue;
+    cursor: pointer;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.main{
+    text-align: center;
+    margin-top: 70px;
+}
+
+.btn{
+    margin-top: 20px;
+    padding: 10px;
+    width: 10%;
+    border: none;
+    background-color: blue;
+    color: white;
+    transition: 0.3s ease-in;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.btn:active{
+    transform: scale(0.92);
+}
+
+.btn:hover{
+    background-color: cornflowerblue;
+    color: blue;
+}
+
+@media screen and (max-width : 425px) {
+    .input{
+        width: 80%;
+    }
 }
